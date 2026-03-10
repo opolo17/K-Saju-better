@@ -1,0 +1,6 @@
+{
+  "name": "k-saju",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

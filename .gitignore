@@ -1,0 +1,18 @@
+# Node
+node_modules
+
+# Vercel
+.vercel
+
+# Build
+dist
+
+# Env
+.env.local
+.env.*
+.env
+.env*.local
+
+.env
+**/ .env
+saju-llm/.env
